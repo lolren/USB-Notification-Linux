@@ -1,0 +1,6 @@
+две команды для запуска
+okk@OKEAN:~$ sudo apt install -y pavucontrol
+и первая
+установить paplay без всего
+
+sudo apt install  paplay
